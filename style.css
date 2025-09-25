@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background: #f4f7fa;
+}
+
+h1 {
+  color: #333;
+}
+
+#count {
+  font-size: 2rem;
+  margin: 20px 0;
+  color: #222;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  /* transition: background 0.3s; */
+}
+
+.buttons button:hover {
+  background: #0056b3;
+}
+
+#message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: darkblue;
+}
